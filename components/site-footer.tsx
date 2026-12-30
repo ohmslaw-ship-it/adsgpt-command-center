@@ -42,7 +42,7 @@ export function SiteFooter() {
                   Email me
                 </Link>
                 <Link
-                  href="https://www.linkedin.com/in/om-raje-a06103286"
+                  href="https://www.linkedin.com/in/om-raje-design"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover-footer-pill-outline inline-flex h-12 items-center justify-center rounded-full border border-white/30 px-6 text-[16px] font-semibold text-white"
